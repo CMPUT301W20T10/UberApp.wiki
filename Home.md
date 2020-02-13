@@ -16,5 +16,5 @@ Is to pass CMPUT 301 :)
 
 ## Project Information
 
-* [Glossary & Information Sources]
+* [Glossary](https://github.com/CMPUT301W20T10/UberApp/wiki/Glossary)
 * [UML Class Diagrams]
