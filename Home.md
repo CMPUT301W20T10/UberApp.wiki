@@ -12,9 +12,9 @@
 * [Ryan Bowler](https://github.com/Bowler1)
 
 ### Our Goal
-Is to pass CMPUT 301 :)
+To pass CMPUT 301 :)
 
 ## Project Information
 
-* [Glossary](https://github.com/CMPUT301W20T10/UberApp/wiki/Glossary)
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T10/UberApp/wiki/Glossary)
 * [UML Class Diagrams]
