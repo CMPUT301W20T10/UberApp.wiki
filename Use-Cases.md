@@ -202,14 +202,10 @@
 Note: This is temporary for copy and paste for each use case for simplicity
 | Type | Description |
 | ---- |:------------|
-| ID   | |
-| Name | |
+| ID   |  |
+| Name |  |
 | Participating Actors | |
 | Goal |  |
-| Trigger |  |
-| Precondition |  |
-| Postcondition |  |
-| Basic Flow |  |
-| Alternative Flow | |
-| Exception Flow | |
-| Includes | |
+| Rationale |  |
+| Story Points Size |  |
+| Risk Level |  |
