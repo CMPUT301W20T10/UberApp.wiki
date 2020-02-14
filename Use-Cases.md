@@ -6,8 +6,8 @@
 | Participating Actors | Rider |
 | Goal | As a rider, I want to request rides between two locations. |
 | Rationale | The rider wants to request a ride from a starting point to an end point |
-| Story Points Size |  |
-| Risk Level |  |
+| Story Points Size | 3 |
+| Risk Level | High |
 
 | Type | Description |
 | ---- |:------------|
@@ -17,7 +17,7 @@
 | Goal | As a rider, I want to see current request I have open |
 | Rationale | The rider would like to view the current request they have open |
 | Story Points Size | 1 |
-| Risk Level |  |
+| Risk Level | High |
 
 | Type | Description |
 | ---- |:------------|
