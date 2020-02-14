@@ -26,16 +26,31 @@
 | Exception Flow | <ol><li>Rider has no open requests</li><li>System presents rider with option to open a new ride request</li></ol>|
 | Includes | |
 
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.03.01 |
+| Name | Notify rider when request is accepted |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider, I want to be notified if my request is accepted. |
+| Trigger | When the driver presses the "Accept" button |
+| Precondition | The rider has submitted a ride request and the driver has accepted the request |
+| Postcondition | The driver is notified of the rider's confirmation |
+| Basic Flow | <ol><li>Driver accepts rider's ride request</li><li>A notification is sent to rider, notifying them of the acceptance</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | |
+
 # Template
+Note: This is temporary for copy and paste for each use case for simplicity
 | Type | Description |
 | ---- |:------------|
 | ID   | |
 | Name | |
 | Participating Actors | |
-| Goal | |
-| Trigger | |
-| Precondition | |
-| Postcondition | |
+| Goal |  |
+| Trigger |  |
+| Precondition |  |
+| Postcondition |  |
 | Basic Flow |  |
 | Alternative Flow | |
 | Exception Flow | |
