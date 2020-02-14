@@ -40,6 +40,20 @@
 | Exception Flow | |
 | Includes | |
 
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.04.01 |
+| Name | Rider cancel requests |
+| Participating Actors | Rider |
+| Goal | As a rider, I want to cancel requests. |
+| Trigger | When rider clicks "Cancel" button when viewing a request. |
+| Precondition | The rider has a ride request. |
+| Postcondition | Ride request removed from rider. |
+| Basic Flow | <ol><li>Rider views current ride request.</li><li>Rider clicks "cancel" button.</li><li>Request is removed from current request, rider no longer can view it.</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | Use case 1.2.1 |
+
 # Template
 Note: This is temporary for copy and paste for each use case for simplicity
 | Type | Description |
