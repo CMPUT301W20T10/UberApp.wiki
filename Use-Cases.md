@@ -54,6 +54,90 @@
 | Exception Flow | |
 | Includes | Use Case 1.2.1 |
 
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.05.01 |
+| Name | Rider contact driver |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider, I want to be able to phone or email the driver who accepted a request. |
+| Trigger | The rider presses the "Contact Driver" button |
+| Precondition | The rider has an active ride request accepted by a driver |
+| Postcondition | The rider is presented with methods of contact for the driver |
+| Basic Flow | <ol><li>The rider presses "Contact Driver" button</li><li>A fragment dialog appears providing the user with methods of contact</li><li>Depending on the option selected by the rider, methods of contact are provided</li><li>User is returned to the previous screen</li></ol> |
+| Alternative Flow | <ol><li>Rider selects email for contact<ol><li>Rider is directed to default email app with the driver's email details pre filled out</li><li>Once the user sends or cancels the email, the rider is returned to the previous screen</li></ol></li><li>Rider selects phone for contact <ol><li>The rider is directed to their default phone app with the driver's phone details filled in</li><li>Once the rider completes the phone call or cancels it, the rider is returned to the previous screen</li></ol></li></ol> |
+| Exception Flow | |
+| Includes | |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.06.01 |
+| Name | Rider is shown estimated fare |
+| Participating Actors | Rider |
+| Goal | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. |
+| Trigger | The rider has submitted a ride request |
+| Precondition | The rider has selected a start and end location for ride request and submitted it |
+| Postcondition |  |
+| Basic Flow | <ol><li>Rider has pressed "Confirm" button after entering details for ride request</li><li>The rider is shown an estimate for the ride fare</li></ol> |
+| Alternative Flow | |
+| Exception Flow | _Identical Start And End Exception_ <ol><li>The rider is alerted with the invalid start and end locations</li></ol> |
+| Includes | 01.01.01 |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.07.01 |
+| Name | Rider confirms ride completion |
+| Participating Actors | Rider |
+| Goal | As a rider, I want to confirm the completion of a request and enable payment. |
+| Trigger | The rider presses "Ride Complete" button |
+| Precondition | The rider has a ride fulfilled by a driver |
+| Postcondition | The rider is taken to the process payment screen |
+| Basic Flow | <ol><li>The rider presses the "Complete Ride" button</li><li>The rider is presented with a confirmation dialog</li><li>The rider presses the "Confirm" button</li><li>The rider is taken to the process payment screen</li></ol> |
+| Alternative Flow | <ol><li>The rider presses the "Cancel" button in the confirmation</li><li>The rider is taken back to the previous screen without ending the ride request</li></ol> |
+| Exception Flow | |
+| Includes | |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.08.01 |
+| Name | Rider cancel ride request |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider, I want to cancel a ride before the rider picks me up. |
+| Trigger | The rider presses the "Cancel Ride" button |
+| Precondition | The rider has a ride request submitted that has been accepted by a driver and driver has not yet arrived |
+| Postcondition |  |
+| Basic Flow | <ol><li>The rider has pressed the "Cancel Ride" button</li><li>The rider is presented with a confirmation dialog</li><li>Rider presses the "Confirm" button</li><li>The driver is sent a notification that the rider has canceled the ride request</li></ol> |
+| Alternative Flow | <ol><li>The rider presses the "Cancel" button in the confirmation dialog</li><li>The rider is sent to previous screen and the ride remains</li></ol> |
+| Exception Flow | |
+| Includes | 01.04.01 |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.10.01 |
+| Name | Rider view Driver's profile |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider, I want to see the driver's profile and ratings. |
+| Trigger | The rider presses on the driver's profile icon |
+| Precondition | The rider has a ride request accepted by a driver |
+| Postcondition |  |
+| Basic Flow | <ol><li>The rider presses on the driver's profile icon</li><li>the rider is taken to the profile screen showing the driver's profile details</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 01.11.01 |
+| Name | Rider rates driver |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. |
+| Trigger | Completion of payment process |
+| Precondition |  |
+| Postcondition |  |
+| Basic Flow | <ol><li>The rider has completed payment</li><li>The rider is presented with the rating dialog</li><li>The rider selects "Thumbs Up" or "Thumbs Down" button</li><li>The system saves the rating to the driver's profile</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | |
+
 # Template
 Note: This is temporary for copy and paste for each use case for simplicity
 | Type | Description |
