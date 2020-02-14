@@ -52,7 +52,7 @@
 | Basic Flow | <ol><li>Rider views current ride request.</li><li>Rider clicks "cancel" button.</li><li>Request is removed from current request, rider no longer can view it.</li></ol> |
 | Alternative Flow | |
 | Exception Flow | |
-| Includes | Use case 1.2.1 |
+| Includes | Use Case 1.2.1 |
 
 # Template
 Note: This is temporary for copy and paste for each use case for simplicity
