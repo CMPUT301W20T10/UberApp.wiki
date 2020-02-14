@@ -1,5 +1,5 @@
-| Term | Definition |
-|------|------------|
+| Term &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Definition |
+|-----------|------------|
 | <a name="Accept"></a>Accept Ride | An option available to drivers upon reviewing a [ride request](#Ride-Request)
 | <a name=">Budget"></a>Budget | A price threshold that [riders](#Rider) set when making a [ride request](#Ride-Request) |
 | <a name=">Driver"></a>Driver | User account type that allows the user to search for nearby [riders](#Rider) and [accept](#Accept) their offers and payments |
