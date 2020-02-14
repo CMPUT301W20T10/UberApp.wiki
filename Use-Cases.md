@@ -1,3 +1,5 @@
+# Use Cases
+## Requests
 | Type | Description |
 | ---- |:------------|
 | ID   | 01.01.01 |
@@ -134,6 +136,64 @@
 | Precondition |  |
 | Postcondition |  |
 | Basic Flow | <ol><li>The rider has completed payment</li><li>The rider is presented with the rating dialog</li><li>The rider selects "Thumbs Up" or "Thumbs Down" button</li><li>The system saves the rating to the driver's profile</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | |
+
+## Status
+| Type | Description |
+| ---- |:------------|
+| ID   | 02.01.01 |
+| Name | Rider and Driver view request status |
+| Participating Actors | Rider, Driver |
+| Goal | As a rider or driver, I want to see the status of a request that I am involved in |
+| Trigger |  |
+| Precondition | A rider or driver has an active request |
+| Postcondition |  |
+| Basic Flow | <ol><li>The rider or driver is on the main screen</li><li>The ride or driver views details of current request</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | 01.02.01 |
+
+## User Profile
+| Type | Description |
+| ---- |:------------|
+| ID   | 03.01.01 |
+| Name | User profile |
+| Participating Actors | Rider, Driver |
+| Goal | As a user, I want a profile with a unique username and my contact information. |
+| Trigger | The user presses on the "Profile" button in the hamburger menu |
+| Precondition | The user has an account in the database |
+| Postcondition |  |
+| Basic Flow | <ol><li>The user presses on the hamburger menu</li><li>The system presents the user with the hamburger menu options</li><li>The user presses on the "Profile Button"</li><li>The system presents the user with their profile information</li></ol> |
+| Alternative Flow | |
+| Exception Flow | |
+| Includes | |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 03.02.01 |
+| Name | User edit contact info |
+| Participating Actors | Rider, Driver |
+| Goal | As a user, I want to edit the contact information in my profile. |
+| Trigger | The user presses the "Edit" button on their profile page |
+| Precondition | The user has an account in the database |
+| Postcondition | The edits have been committed to the database |
+| Basic Flow | <ol><li>The user presses the "Edit" button on their profile</li><li>The user is taken to the edit profile screen</li><li>The user fills in the fields they wish to edit</li><li>The user presses the "Save" button</li><li>The system saves the edits to the database</li><li>The user is returned to the profile screen</li></ol> |
+| Alternative Flow | <ol><li>The user presses the "Cancel" button on the edit profile screen</li><li>The user is returned to the profile screen</li><li>System discards the edits</li></ol>|
+| Exception Flow | _Essential Field Exception_ <ol><li>User presses the "Save" button with empty essential fields</li><li>System refuses to save and notifies user that required fields must be filled</li></ol> |
+| Includes | 03.01.01 |
+
+| Type | Description |
+| ---- |:------------|
+| ID   | 03.03.01 |
+| Name | User view profile of other users |
+| Participating Actors | Rider, Driver |
+| Goal | As a user, I want to, when a username is presented for a thing, retrieve and show its contact information. |
+| Trigger | User taps on the username of another user |
+| Precondition |  |
+| Postcondition |  |
+| Basic Flow |  |
 | Alternative Flow | |
 | Exception Flow | |
 | Includes | |
