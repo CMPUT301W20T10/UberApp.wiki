@@ -21,6 +21,7 @@
 
 ## QR Scan
 ![Scanner](https://github.com/CMPUT301W20T10/UberApp/blob/master/doc/UIMockupsStoryboards/Scanner-Activity.png)
+![Scanner with code](https://github.com/CMPUT301W20T10/UberApp/blob/master/doc/UIMockupsStoryboards/QRpayment-Activity.png)
 
 ## Search
 ![Search](https://github.com/CMPUT301W20T10/UberApp/blob/master/doc/UIMockupsStoryboards/Search-Activity.png)
