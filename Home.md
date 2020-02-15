@@ -6,12 +6,12 @@
 ### The Developers
 | Name | CCID | GitHub Account |
 |:-----|:----:|:---------------|
-| Alex Laevens |  | [ALaevens](https://github.com/ALaevens) |
+| Alex Laevens | alaevens | [ALaevens](https://github.com/ALaevens) |
 | Allan Manuba |  | [TurnipXenon](https://github.com/TurnipXenon) |
 | Ishara Hettiara | | [Titaniayuki](https://github.com/Titaniayuki) |
 | Joshua Mayer | mayer | [SoraCasus](https://github.com/SoraCasus) |
 | Kevin Li | | [kli885](https://github.com/kli885)
-| Ryan Bowler | bowler | [Bowler1](https://github.com/Bowler1)
+| Ryan Bowler | | [Bowler1](https://github.com/Bowler1)
 
 ### Our Goal
 To pass CMPUT 301 :)
