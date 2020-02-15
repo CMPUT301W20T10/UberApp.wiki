@@ -4,12 +4,14 @@
 **UberApp** is an Android application that utilizes a driver and rider system. Riders are provided a convenient, and inexpensive taxi service that maximizes efficiency by minimizing wait times. For drivers, UberApp provides jobs that allow you to set your own hours and earn money from the comfort of your own vehicle.
 
 ### The Developers
-* [Alex Laevens](https://github.com/ALaevens)
-* [Allan Manuba](https://github.com/TurnipXenon)
-* [Ishara Hettiara](https://github.com/Titaniayuki)
-* [Joshua Mayer](https://github.com/SoraCasus)
-* [Kevin Li](https://github.com/kli885)
-* [Ryan Bowler](https://github.com/Bowler1)
+| Name | CCID | GitHub Account |
+|:-----|:----:|:---------------|
+| Alex Laevens |  | [ALaevens](https://github.com/ALaevens) |
+| Allan Manuba |  | [TurnipXenon](https://github.com/TurnipXenon) |
+| Ishara Hettiara | | [Titaniayuki](https://github.com/Titaniayuki) |
+| Joshua Mayer | mayer | [SoraCasus](https://github.com/SoraCasus) |
+| Kevin Li | | [kli885](https://github.com/kli885)
+| Ryan Bowler | | [Bowler1](https://github.com/Bowler1)
 
 ### Our Goal
 To pass CMPUT 301 :)
