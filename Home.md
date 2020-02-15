@@ -7,7 +7,7 @@
 | Name | CCID | GitHub Account |
 |:-----|:----:|:---------------|
 | Alex Laevens | alaevens | [ALaevens](https://github.com/ALaevens) |
-| Allan Manuba |  | [TurnipXenon](https://github.com/TurnipXenon) |
+| Allan Manuba | manuba | [TurnipXenon](https://github.com/TurnipXenon) |
 | Ishara Hettiara |hettiara| [Titaniayuki](https://github.com/Titaniayuki) |
 | Joshua Mayer | mayer | [SoraCasus](https://github.com/SoraCasus) |
 | Kevin Li | kli7 | [kli885](https://github.com/kli885)
