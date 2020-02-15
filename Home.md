@@ -8,7 +8,7 @@
 |:-----|:----:|:---------------|
 | Alex Laevens | alaevens | [ALaevens](https://github.com/ALaevens) |
 | Allan Manuba |  | [TurnipXenon](https://github.com/TurnipXenon) |
-| Ishara Hettiara | | [Titaniayuki](https://github.com/Titaniayuki) |
+| Ishara Hettiara |hettiara| [Titaniayuki](https://github.com/Titaniayuki) |
 | Joshua Mayer | mayer | [SoraCasus](https://github.com/SoraCasus) |
 | Kevin Li | kli7 | [kli885](https://github.com/kli885)
 | Ryan Bowler | bowler | [Bowler1](https://github.com/Bowler1)
