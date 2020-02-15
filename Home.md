@@ -11,7 +11,7 @@
 | Ishara Hettiara | | [Titaniayuki](https://github.com/Titaniayuki) |
 | Joshua Mayer | mayer | [SoraCasus](https://github.com/SoraCasus) |
 | Kevin Li | | [kli885](https://github.com/kli885)
-| Ryan Bowler | | [Bowler1](https://github.com/Bowler1)
+| Ryan Bowler | bowler | [Bowler1](https://github.com/Bowler1)
 
 ### Our Goal
 To pass CMPUT 301 :)
