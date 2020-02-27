@@ -16,6 +16,11 @@
 ### Our Goal
 To pass CMPUT 301 :)
 
+### Todo
+Make a table to indicate who has completed what (Backlog) <br>
+Make new shared google account for Google Maps API <br>
+
+
 ## Project Information
 
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T10/UberApp/wiki/Glossary)
