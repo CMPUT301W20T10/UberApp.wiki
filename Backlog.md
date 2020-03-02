@@ -1,5 +1,5 @@
 | Use Case | Details | Name |
-| ---| --- |
+| ---| --- | --- |
 | 01.01.01 | Rider requests rides |  |
 | 01.02.01 | Rider view open requests |  |
 | 01.03.01 | Notify rider when request is accepted |  |
