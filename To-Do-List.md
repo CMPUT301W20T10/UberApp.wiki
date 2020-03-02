@@ -1,13 +1,13 @@
 ## **App Login:**
 Layout login page
-* Layout sign-in page
+* Layout sign-in page (Joshua)
 * Layout rider home page
 * Layout driver home page
 
-* link signup from login to signup page
+* link signup from login to signup page (Joshua)
 * Save signup information
 
-* User login for both riders and drivers
+* User login for both riders and drivers (Joshua)
 * Have Login link to the correct home page
 
 ## **Rider:**
