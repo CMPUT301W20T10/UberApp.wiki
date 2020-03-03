@@ -53,3 +53,10 @@
 | ---| --- | --- |
 | 08.01.01 | Rider generate QR code for payment |  |
 | 08.02.01 | Driver scans QR code to accept payment |  |
+
+## User Access
+| Use Case | Details | Name |
+| ---| --- | --- |
+| 09.01.01 | User logs in with unique identifier | Joshua |
+| 09.02.01 | User creates new account | Joshua |
+| 09.03.01 | User may log in as rider or driver | Joshua |
