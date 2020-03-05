@@ -1,7 +1,7 @@
 ## Requests
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 01.01.01 | Rider requests rides |  |
+| 01.01.01 | Rider requests rides | Ishara |
 | 01.02.01 | Rider view open requests |  |
 | 01.03.01 | Notify rider when request is accepted |  |
 | 01.04.01 | Rider cancels request |  |
