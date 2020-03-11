@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/CMPUT301W20T10/UberApp/raw/master/doc/SequenceDia/SequenceDia.png)
+![](https://github.com/CMPUT301W20T10/UberApp/blob/master/doc/SequenceDia/SequenceDia.png)
