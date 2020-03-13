@@ -82,4 +82,134 @@ What is important is that each class uses <strong>some logical order,</strong> w
 #### Overloads: never split
 When a class has multiple constructors, or multiple methods with the same name, those appear sequentially, with no other code in between (not even private members).
 
+# Formatting
+<strong>Terminology Note:</strong> <i>block-like construct</i> refers to the body of a class, method or constructor. Note that any array initializer may optionally be treated as if it were a block-like construct.
 
+## Braces
+### Braces are used where optional
+Braces are used with if, else, for, do and while statements, even when the body is empty or contains only a single statement.
+
+### Nonempty blocks: K & R style
+Braces follow the Kernighan and Ritchie style ("Egyptian brackets") for non-empty blocks and block-like constructs:
+<ul>
+<li> No line breaks before the opening brace.</li>
+<li> Line break after the opening brace.</li>
+<li> Line break before the closing brace. </li>
+<li> Line break after the closing brace, <i>only if</i> that brace terminates a statement or terminates the body of a method, constructor, or <i>named</i> class. For example, there is no line break after the brace if it is followed by else or a comma.</li>
+</ul>
+Examples:
+
+```java
+return () -> {
+    while(condition()) {
+        method();
+    }
+};
+
+return new MyClass() {
+    @Override
+    public void method() {
+        if (condition()) {
+            try {
+                something();
+            } catch (Exception e) {
+                recover();
+            }
+        } else if (otherCondition()) {
+            somethingElse();
+        } else {
+            lastThing();
+        }
+    }
+};
+
+```
+
+A few exceptions for enum classes are given in the Enum classes section
+
+### Empty blocks: may be concise
+An empty block or block-like construct may be in K & R style. Alternatively, it may be closed immediately after it is opened, with no characters or line break in between ( {} ), <strong>unless</strong> it is part of a multi-block statement (one that directly contains multiple blocks: if/else or try/catch/finally).
+
+Examples:
+
+```java
+// This is acceptable
+void doNothing() {}
+
+// This is equally acceptable
+void doNothing() {
+}
+
+// This is not acceptable: No concise empty blocks in a multi-block statment
+try {
+    doSomething();
+} catch(Exception e) {}
+
+```
+
+## Block indentation: +4 spaces
+Each time a new block or block-like construct is opened, the indent increases by four spaces. When the block ends, the intent returns to the previous indent level. The indent level applies to both code and comments throughout the block.
+
+## One statement per line
+Each statement is followed by a line break.
+
+## Column limit: 100
+Java code has a column limit of 100 characters. A "character" means any Unicode code point. Except, as noted below, any line that would exceed this limit must be line-wrapped, as explained later.
+<br>
+Each Unicode code point counts as one character, even if its display width is greater or less. For example, if using fullwidth characters, you may choose to wrap the line earlier than where this rule strictly requires.
+
+
+Exceptions:
+<ol>
+<li> Lines where obeying the column limit is not possible (for example, a long URL in Javadoc, or long JSNI method reference) </li>
+<li> package and import statements </li>
+<li> Command lines in a comment that may be cut-and-pasted into a shell </li>
+</ol>
+
+## Line-wrapping
+<strong>Terminology Note:</strong> When code that might otherwise legally occupy a single line is divided into multiple lines, this activity is called line-wrapping
+<br>
+There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
+<br><br>
+<strong>Note:</strong> While the typical reason for line-wrapping is to avoid overflowing the column limit, even code that would in fact fit within the column limit may be line-wrapped at the author's discretion.
+<br><br>
+<strong>Tip:</strong> Extracting a method or local variable may solve the problem without the need to line-wrap.
+
+### Where to break
+The prime directive of line-wrapping is: prefer to break at a <strong>higher syntactic level</strong>. Also:
+<ol>
+<li> When a line is broken at a <i>non-assignment</i> operator the break comes before the symbol. (Note that this is not the same practice used for other languages, such as C++ and JavaScript)
+<ul>
+<li>This also applies to the following "operator-like" symbols:
+<ul>
+<li> the dot separator ( . ) </li>
+<li> the two colons of a method reference ( :: ) </li>
+<li> an ampersand in a type bound ( <T extends Foo & Bar> ) </li>
+<li> a pipe in a catch block ( catch (FooException | BarException e) )</li>
+</ul></li>
+</ul></li>
+<li> When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable 
+<ul>
+<li> This also applies to the "assignment-operator-like" colon in an enhanced for ("foreach") statement. </li>
+</ul></li>
+<li> A method or constructor name stays attached to the open parentheses( ( ) that follows it.</li>
+<li> A comma ( , ) stays attached to the token that precedes it</li>
+<li> A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression</li>
+</ol>
+Examples:
+
+```java
+MyLambda<String, Long, Object> lambda =
+    (String label, Long value, Object obj) -> {
+        . . .
+    };
+
+Predicate<String> predicate = str ->
+    longExpressionInvolving(str);
+```
+<strong>Note:</strong> The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
+
+### Indent continuation lines at least +8 spaces
+When line-wrapping, each line after the first (each continuation line) is indented at least +8 from the original line
+<br><br>
+When there are multiple continuation lines, indentation may be varied beyond +8 as desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.
