@@ -9,7 +9,7 @@
 | 01.06.01 | Estimate Fare |  |
 | 01.07.01 | Rider confirms ride completion |  |
 | 01.08.01 | Rider cancels ride |  |
-| 01.10.01 | Rider views driver's profile |  |
+| 01.10.01 | Rider views driver's profile | Ryan |
 | 01.11.01 | Rider rates driver |  |
 
 ## Status
