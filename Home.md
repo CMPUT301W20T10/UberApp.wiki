@@ -16,6 +16,11 @@
 ### Our Goal
 To pass CMPUT 301 :)
 
+- Add description to readme
+- Make readme presentable
+- Update UML in wiki
+- Multiplicity and associations in UML
+- 
 
 ## Project Information
 
