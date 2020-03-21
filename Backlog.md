@@ -27,13 +27,13 @@
 ## Searching
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 04.01.01 | Driver browse for open requests |  |
+| 04.01.01 | Driver browse for open requests | Kevin |
 
 ## Accepting
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 05.01.01 | Driver accepts a request |  |
-| 05.02.01 | Driver view active request |  |
+| 05.01.01 | Driver accepts a request | Kevin |
+| 05.02.01 | Driver view active request | Kevin |
 | 05.03.01 | Notify driver when ride is accepted |  |
 
 ## Offline Behaviour
@@ -46,7 +46,7 @@
 | Use Case | Details | Name |
 | ---| --- | --- |
 | 07.01.01 | Rider select start and end points of request |  |
-| 07.02.01 | Driver able to view start and end points |  |
+| 07.02.01 | Driver able to view start and end points | Kevin |
 
 ## Payment
 | Use Case | Details | Name |
