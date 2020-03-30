@@ -2,7 +2,7 @@
 | Use Case | Details | Name |
 | ---| --- | --- |
 | 01.01.01 | Rider requests rides | Ishara |
-| 01.02.01 | Rider view open requests |  |
+| 01.02.01 | Rider view open requests | Alex |
 | 01.03.01 | Notify rider when request is accepted |  |
 | 01.04.01 | Rider cancels request |  |
 | 01.05.01 | Rider contacts driver |  |
@@ -10,7 +10,7 @@
 | 01.07.01 | Rider confirms ride completion |  |
 | 01.08.01 | Rider cancels ride |  |
 | 01.10.01 | Rider views driver's profile | Ryan |
-| 01.11.01 | Rider rates driver |  |
+| 01.11.01 | Rider rates driver | Alex |
 
 ## Status
 | Use Case | Details | Name |
