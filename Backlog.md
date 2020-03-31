@@ -15,7 +15,7 @@
 ## Status
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 02.01.01 | Rider or driver view ride status |  |
+| 02.01.01 | Rider or driver view ride status | Alex |
 
 ## User Profile
 | Use Case | Details | Name |
