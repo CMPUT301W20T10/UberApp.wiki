@@ -4,7 +4,7 @@
 | 01.01.01 | Rider requests rides | Ishara |
 | 01.02.01 | Rider view open requests | Alex |
 | 01.03.01 | Notify rider when request is accepted |  |
-| 01.04.01 | Rider cancels request | Alex W.I.P |
+| 01.04.01 | Rider cancels request | Alex |
 | 01.05.01 | Rider contacts driver |  |
 | 01.06.01 | Estimate Fare |  |
 | 01.07.01 | Rider confirms ride completion |  |
