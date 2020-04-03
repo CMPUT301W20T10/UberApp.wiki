@@ -12,6 +12,9 @@
 | 01.10.01 | Rider views driver's profile | Ryan |
 | 01.11.01 | Rider rates driver | Alex |
 
+[01.04.01] / [01.08.01] Are available under 'Active' on the history page (Trashcan Icon)
+[01.11.01] is available by tapping a log in the history page in either mode.
+
 ## Status
 | Use Case | Details | Name |
 | ---| --- | --- |
