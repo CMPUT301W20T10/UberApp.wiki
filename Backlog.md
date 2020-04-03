@@ -40,7 +40,9 @@
 | Use Case | Details | Name |
 | ---| --- | --- |
 | 06.01.01 | Driver able to see accepted requests when offline |  |  
-| 06.02.01 | Rider view active request while offline |  |
+| 06.02.01 | Rider view active request while offline | *Alex |
+
+* only persists as long as App isn't restarted
 
 ## Location
 | Use Case | Details | Name |
