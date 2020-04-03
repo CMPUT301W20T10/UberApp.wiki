@@ -51,7 +51,7 @@
 ## Location
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 07.01.01 | Rider select start and end points of request |  |
+| 07.01.01 | Rider select start and end points of request |Ishara|
 | 07.02.01 | Driver able to view start and end points | Kevin |
 
 ## Payment
