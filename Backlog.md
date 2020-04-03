@@ -58,7 +58,7 @@
 | Use Case | Details | Name |
 | ---| --- | --- |
 | 08.01.01 | Rider generate QR code for payment |  |
-| 08.02.01 | Driver scans QR code to accept payment |  |
+| 08.02.01 | Driver scans QR code to accept payment | Joshua |
 
 ## User Access
 | Use Case | Details | Name |
