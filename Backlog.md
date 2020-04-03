@@ -3,12 +3,12 @@
 | ---| --- | --- |
 | 01.01.01 | Rider requests rides | Ishara |
 | 01.02.01 | Rider view open requests | Alex |
-| 01.03.01 | Notify rider when request is accepted |  |
+| 01.03.01 | Notify rider when request is accepted | INCOMPLETE |
 | 01.04.01 | Rider cancels request | Alex |
-| 01.05.01 | Rider contacts driver |  |
-| 01.06.01 | Estimate Fare |  |
-| 01.07.01 | Rider confirms ride completion |  |
-| 01.08.01 | Rider cancels ride |  |
+| 01.05.01 | Rider contacts driver | Ryan |
+| 01.06.01 | Estimate Fare | Kevin |
+| 01.07.01 | Rider confirms ride completion | INCOMPLETE |
+| 01.08.01 | Rider cancels ride | Alex |
 | 01.10.01 | Rider views driver's profile | Ryan |
 | 01.11.01 | Rider rates driver | Alex |
 
