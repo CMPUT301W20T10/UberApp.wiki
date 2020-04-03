@@ -3,11 +3,11 @@
 | ---| --- | --- |
 | 01.01.01 | Rider requests rides | Ishara |
 | 01.02.01 | Rider view open requests | Alex |
-| 01.03.01 | Notify rider when request is accepted | INCOMPLETE |
+| 01.03.01 | Notify rider when request is accepted | Incomplete |
 | 01.04.01 | Rider cancels request | Alex |
 | 01.05.01 | Rider contacts driver | Ryan |
 | 01.06.01 | Estimate Fare | Kevin |
-| 01.07.01 | Rider confirms ride completion | INCOMPLETE |
+| 01.07.01 | Rider confirms ride completion | Incomplete |
 | 01.08.01 | Rider cancels ride | Alex |
 | 01.10.01 | Rider views driver's profile | Ryan |
 | 01.11.01 | Rider rates driver | Alex |
@@ -38,13 +38,13 @@
 | ---| --- | --- |
 | 05.01.01 | Driver accepts a request | Kevin |
 | 05.02.01 | Driver view active request | Kevin |
-| 05.03.01 | Notify driver when ride is accepted |  |
+| 05.03.01 | Notify driver when ride is accepted | Incomplete |
 
 ## Offline Behaviour
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 06.01.01 | Driver able to see accepted requests when offline |  |  
-| 06.02.01 | Rider view active request while offline | *Alex |
+| 06.01.01 | Driver able to see accepted requests when offline | Kevin |  
+| 06.02.01 | Rider view active request while offline | Alex |
 
 [06.02.01] only persists as long as App isn't restarted
 
@@ -57,7 +57,7 @@
 ## Payment
 | Use Case | Details | Name |
 | ---| --- | --- |
-| 08.01.01 | Rider generate QR code for payment |  |
+| 08.01.01 | Rider generate QR code for payment | Incomplete |
 | 08.02.01 | Driver scans QR code to accept payment | Joshua |
 
 ## User Access
